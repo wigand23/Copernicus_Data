@@ -8,3 +8,5 @@ https://wekeo.copernicus.eu
 
 They also provide a Jupyter Catalogue with training sessions: https://gateway.prod.wekeo2.eu/notebooks?theme=Training
 
+and an easy to follow "How to"
+https://help.wekeo.eu/en/articles/6751608-how-to-use-the-hda-api-in-python
